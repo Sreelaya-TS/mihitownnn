@@ -1,3 +1,8 @@
+@font-face {
+  font-family: 'pixel';
+  src: url('./assets/m5x7.ttf') format('truetype');
+}
+
 body {
   min-height: 100vh;
   min-width: 100vh;
@@ -6,28 +11,36 @@ body {
 }
 
 h1 {
-    text-align: center;
-    font-weight: 700;
-    font-size: 50px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 50px;
+  font-family: 'pixel', sans-serif;
+}
+
+h3 {
+  text-align: center;
+  font-family: 'pixel', sans-serif;
 }
 
 p {
-    text-align: center;
-    font-size: 30px;
-    font-weight: bold;
+  text-align: center;
+  font-size: 60px;
+  font-weight: bold;
+  font-family: 'pixel', sans-serif;
 }
 
 .actions {
-    display: flex;
-    justify-content: center;
+  display: flex;
+  justify-content: center;
 }
 
 .actions button {
-    padding: 8px 16px;
-    font-size: 30px;
-    border-radius: 10px;
-    background-color: #ff0000;
-    color: white;
+  padding: 8px 16px;
+  font-size: 36px;
+  border-radius: 10px;
+  background-color: #ff0000;
+  color: white;
+  font-family: 'pixel', sans-serif;
 }
 
 .grid-container {

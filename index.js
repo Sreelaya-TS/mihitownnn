@@ -4,7 +4,7 @@ let firstCard, secondCard;
 let lockBoard = false;
 let score = 0;
 let gameStarted = false;
-let seconds = 20;
+let seconds = 25;
 let timer;
 let disabledCards = 0;
 
@@ -61,7 +61,7 @@ function flipCard() {
         gameStarted = false;
         clearInterval(timer);
         alert("Time's up! Game over.");
-        seconds = 20;
+        seconds = 25;
         resetBoard();
         shuffleCards();
         score = 0;
@@ -69,7 +69,7 @@ function flipCard() {
         gridContainer.innerHTML = "";
         generateCards();
       }
-      document.getElementById("time").textContent = seconds;
+      document.getElementById("time").textContent = `Time: ${seconds}`;
     }, 1000);
   }
   if (this === firstCard) return;
@@ -130,15 +130,15 @@ function restart() {
   generateCards();
 
   clearInterval(timer);
-  seconds = 20;
+  seconds = 25;
 
   timer = setInterval(() => {
     seconds--;
     if (seconds < 0) {
       gameStarted = false;
       clearInterval(timer);
-      seconds = 20;
+      seconds = 25;
     }
-    document.getElementById("time").textContent = seconds;
+    document.getElementById("time").textContent = `Time: ${seconds}`;
     }, 1000);
 }
