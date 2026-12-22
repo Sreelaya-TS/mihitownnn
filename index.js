@@ -3,6 +3,10 @@ let cards = [];
 let firstCard, secondCard;
 let lockBoard = false;
 let score = 0;
+let gameStarted = false;
+let seconds = 20;
+let timer;
+let disabledCards = 0;
 
 document.querySelector(".score").textContent = score;
 
@@ -45,6 +49,19 @@ function generateCards() {
 
 function flipCard() {
   if (lockBoard) return;
+  if (!gameStarted) {
+    gameStarted = true;
+    timer = setInterval(() => {
+      seconds--;
+      if (seconds < 0) {
+        gameStarted = false;
+        clearInterval(timer);
+        alert("Time's up! Game over.");
+        seconds = 20;
+      }
+      document.getElementById("time").textContent = seconds;
+    }, 1000);
+  }
   if (this === firstCard) return;
 
   this.classList.add("flipped");
@@ -55,8 +72,6 @@ function flipCard() {
   }
 
   secondCard = this;
-
-  document.querySelector(".score").textContent = score;
   lockBoard = true;
 
   checkForMatch();
@@ -64,13 +79,20 @@ function flipCard() {
 
 function checkForMatch() {
   let isMatch = firstCard.dataset.name === secondCard.dataset.name;
+
   isMatch ? disableCards() : unflipCards();
-  score++;
 }
 
 function disableCards() {
   firstCard.removeEventListener("click", flipCard);
   secondCard.removeEventListener("click", flipCard);
+  score++;
+  document.querySelector(".score").textContent = score;
+  disabledCards += 2;
+  if (disabledCards === cards.length) {
+    clearInterval(timer);
+    alert("Congratulations! You've matched all the cards!");
+  }
 
   resetBoard();
 }
@@ -88,8 +110,6 @@ function resetBoard() {
   secondCard = null;
   lockBoard = false;
 }
-let seconds = 20;
-let timer;
 
 function restart() {
   resetBoard();
@@ -99,20 +119,16 @@ function restart() {
   gridContainer.innerHTML = "";
   generateCards();
 
-
-
   clearInterval(timer);
   seconds = 20;
 
   timer = setInterval(() => {
-    document.getElementById("time").textContent = seconds;
     seconds--;
-
     if (seconds < 0) {
-            clearInterval(timer);
-        }
+      gameStarted = false;
+      clearInterval(timer);
+      seconds = 20;
+    }
+    document.getElementById("time").textContent = seconds;
     }, 1000);
-
-  
 }
-
