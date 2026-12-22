@@ -53,6 +53,10 @@ function flipCard() {
     gameStarted = true;
     timer = setInterval(() => {
       seconds--;
+      if (seconds === 6) {
+        const warningSound = document.getElementById("6-second-warning");
+        warningSound.play();
+      }
       if (seconds < 0) {
         gameStarted = false;
         clearInterval(timer);
