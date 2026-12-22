@@ -1,0 +1,38 @@
+[
+    {
+        "image": "../assets/cake.png",
+        "name": "cake"
+    },
+    {
+        "image": "../assets/cookies.png",
+        "name": "cookies"
+    },
+    {
+        "image": "../assets/hotchoco.png",
+        "name": "hotchoco"
+    },
+    {
+        "image": "../assets/mug1.png",
+        "name": "mug1"
+    },
+    {
+        "image": "../assets/mug2.png",
+        "name": "mug2"
+    },
+    {
+        "image": "../assets/smallchoco.png",
+        "name": "smallchoco"
+    },
+    {
+        "image": "../assets/tree.png",
+        "name": "tree"
+    },
+    {
+        "image": "../assets/chococook.png",
+        "name": "chococook"
+    },
+    {
+        "image": "../assets/cookiestack.png",
+        "name": "cookiestack"
+    }  
+]
