@@ -55,7 +55,7 @@ function flipCard() {
   }
 
   secondCard = this;
-  score++;
+
   document.querySelector(".score").textContent = score;
   lockBoard = true;
 
@@ -64,8 +64,8 @@ function flipCard() {
 
 function checkForMatch() {
   let isMatch = firstCard.dataset.name === secondCard.dataset.name;
-
   isMatch ? disableCards() : unflipCards();
+  score++;
 }
 
 function disableCards() {
