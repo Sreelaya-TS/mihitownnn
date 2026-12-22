@@ -58,6 +58,12 @@ function flipCard() {
         clearInterval(timer);
         alert("Time's up! Game over.");
         seconds = 20;
+        resetBoard();
+        shuffleCards();
+        score = 0;
+        document.querySelector(".score").textContent = score;
+        gridContainer.innerHTML = "";
+        generateCards();
       }
       document.getElementById("time").textContent = seconds;
     }, 1000);
