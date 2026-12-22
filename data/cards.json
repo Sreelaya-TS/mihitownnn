@@ -1,38 +1,38 @@
 [
     {
-        "image": "../assets/cake.png",
-        "name": "cake"
+        "image": "../assets/1.png",
+        "name": "1"
     },
     {
-        "image": "../assets/cookies.png",
-        "name": "cookies"
+        "image": "../assets/2.png",
+        "name": "2"
     },
     {
-        "image": "../assets/hotchoco.png",
-        "name": "hotchoco"
+        "image": "../assets/3.png",
+        "name": "3"
     },
     {
-        "image": "../assets/mug1.png",
-        "name": "mug1"
+        "image": "../assets/4.png",
+        "name": "4"
     },
     {
-        "image": "../assets/mug2.png",
-        "name": "mug2"
+        "image": "../assets/5.png",
+        "name": "5"
     },
     {
-        "image": "../assets/smallchoco.png",
-        "name": "smallchoco"
+        "image": "../assets/6.png",
+        "name": "6"
     },
     {
-        "image": "../assets/tree.png",
-        "name": "tree"
+        "image": "../assets/7.png",
+        "name": "7"
     },
     {
-        "image": "../assets/chococook.png",
-        "name": "chococook"
+        "image": "../assets/8.png",
+        "name": "8"
     },
     {
-        "image": "../assets/cookiestack.png",
-        "name": "cookiestack"
+        "image": "../assets/9.png",
+        "name": "9"
     }  
 ]
